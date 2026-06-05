@@ -69,10 +69,6 @@ if analyze and uploaded_file:
                     You are an expert resume reviewer with years of experience in HR and recruitment.
                     {prompt}
                 """,
-                config={
-                    "temperature": 0.7,
-                    "max_output_tokens": 1000
-                }
             )
         st.markdown("### Analysis Results")
         st.markdown(response.text)
